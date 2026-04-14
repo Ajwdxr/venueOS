@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# venueOS specific
+.next-build/
+.next-release/
+venueos-app/
